@@ -1,4 +1,4 @@
-# Mohammadreza Haghighatju
+# Mohammadreza(Reza) Haghighatju
 
 MSc Data Science Graduate based in Manchester, United Kingdom.
 
