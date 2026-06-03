@@ -23,20 +23,45 @@ My academic and professional work focuses on transforming raw data into meaningf
 
 ## Featured Projects
 
-### Hotel Booking Behavioural Analytics
-Behavioural analytics framework developed using Google Analytics 4 and BigQuery to analyse visitor interactions within 3D virtual hotel tours.
+### 🏨 [Hotel Booking Behavioural Analytics](https://github.com/Rezahaghighatju/hotel-booking-behavioural-analytics)
 
-### Airport Ticketing Database System
-Designed and implemented a fully normalised SQL Server database including stored procedures, triggers, views, and analytical reporting.
+Behavioural analytics and machine learning framework developed using Google Analytics 4, BigQuery, SQL, and Python to predict hotel booking decisions from 3D virtual tour interactions.
 
-### Customer Churn Prediction
-Developed machine learning models using Python to identify customers at risk of leaving and support retention strategies.
+---
 
-### Steam Recommendation Engine
-Built recommendation systems using Apache Spark and MLflow with collaborative filtering techniques.
+### ✈️ [Airport Ticketing Database System](https://github.com/Rezahaghighatju/airport-ticketing-database-system)
 
-### Power BI Population Analytics Dashboard
-Created interactive dashboards and DAX measures to analyse global demographic trends.
+Designed and implemented a fully normalised SQL Server database system including stored procedures, functions, triggers, views, and analytical reporting for airport ticket management.
+
+---
+
+### 📉 [Customer Churn Prediction](https://github.com/Rezahaghighatju/customer-churn-prediction)
+
+Developed and evaluated machine learning models using Python and Scikit-learn to identify customers at risk of churn and support retention strategies.
+
+---
+
+### 🎮 [Steam Recommendation Engine](https://github.com/Rezahaghighatju/steam-game-recommender-system)
+
+Built a recommendation system using Apache Spark, PySpark, ALS collaborative filtering, and MLflow to generate personalised game recommendations from implicit user feedback.
+
+---
+
+### 🎬 [IMDB Sentiment Analysis](https://github.com/Rezahaghighatju/imdb-sentiment-analysis)
+
+Implemented a natural language processing pipeline using TF-IDF and Logistic Regression to classify movie reviews as positive or negative.
+
+---
+
+### 📊 [Power BI Population Analytics Dashboard](https://github.com/Rezahaghighatju/population-dashboard-powerbi)
+
+Created an interactive Power BI dashboard with DAX measures and data visualisations to analyse global population trends, urbanisation patterns, and demographic indicators.
+
+---
+
+### 💳 [Credit Card Client Segmentation](https://github.com/Rezahaghighatju/credit-card-client-segmentation)
+
+Applied K-Means and DBSCAN clustering techniques to segment credit card customers and identify behavioural patterns for business decision-making.
 
 ## Contact
 
